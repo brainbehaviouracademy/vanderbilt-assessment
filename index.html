@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NICHQ Vanderbilt Assessment Scale — Parent Informant</title>
+<meta name="description" content="Interactive digital version of the NICHQ Vanderbilt Assessment Scale (Parent Informant) for ADHD/behavioral screening.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="header-badge">NICHQ · Vanderbilt Assessment Scale</div>
+    <h1>Parent Informant Assessment</h1>
+    <div class="header-subtitle">American Academy of Pediatrics · Revised 11/02</div>
+  </div>
+</div>
+
+<div class="wrapper">
+
+  <!-- BASIC INFO -->
+  <div class="info-card">
+    <h2>Child & Parent Information</h2>
+    <div class="field-grid three">
+      <div class="field">
+        <label for="today-date">Today's Date</label>
+        <input type="date" id="today-date">
+      </div>
+      <div class="field">
+        <label for="child-name">Child's Name</label>
+        <input type="text" id="child-name" placeholder="Full name">
+      </div>
+      <div class="field">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob">
+      </div>
+      <div class="field">
+        <label for="parent-name">Parent's Name</label>
+        <input type="text" id="parent-name" placeholder="Full name">
+      </div>
+      <div class="field">
+        <label for="parent-phone">Parent's Phone</label>
+        <input type="tel" id="parent-phone" placeholder="Phone number">
+      </div>
+    </div>
+  </div>
+
+  <!-- DIRECTIONS -->
+  <div class="directions">
+    <strong>Directions:</strong> Each rating should be considered in the context of what is appropriate for the age of your child. When completing this form, please think about your child's behaviors in the <strong>past 6 months</strong>.
+  </div>
+
+  <!-- MEDICATION -->
+  <div class="med-row">
+    <span>Is this evaluation based on a time when the child:</span>
+    <div class="med-option">
+      <input type="radio" name="medication" id="med-yes" value="on">
+      <label for="med-yes">Was on medication</label>
+    </div>
+    <div class="med-option">
+      <input type="radio" name="medication" id="med-no" value="off">
+      <label for="med-no">Was not on medication</label>
+    </div>
+    <div class="med-option">
+      <input type="radio" name="medication" id="med-unsure" value="unsure">
+      <label for="med-unsure">Not sure</label>
+    </div>
+  </div>
+
+  <!-- SECTION A: INATTENTION (Q1–9) -->
+  <div class="section-head inattention">
+    <h3>Inattention Symptoms</h3>
+    <span class="section-range">Questions 1–9</span>
+  </div>
+  <div class="q-table" id="table-inattention"></div>
+
+  <!-- SECTION B: HYPERACTIVITY (Q10–18) -->
+  <div class="section-head hyperactivity">
+    <h3>Hyperactivity / Impulsivity</h3>
+    <span class="section-range">Questions 10–18</span>
+  </div>
+  <div class="q-table" id="table-hyperactivity"></div>
+
+  <!-- SECTION C: ODD (Q19–26) -->
+  <div class="section-head odd">
+    <h3>Oppositional Defiant Disorder</h3>
+    <span class="section-range">Questions 19–26</span>
+  </div>
+  <div class="q-table" id="table-odd"></div>
+
+  <!-- SECTION D: CONDUCT (Q27–40) -->
+  <div class="section-head conduct">
+    <h3>Conduct Disorder</h3>
+    <span class="section-range">Questions 27–40</span>
+  </div>
+  <div class="q-table" id="table-conduct"></div>
+
+  <!-- SECTION E: ANXIETY/DEPRESSION (Q41–47) -->
+  <div class="section-head anxiety">
+    <h3>Anxiety / Depression</h3>
+    <span class="section-range">Questions 41–47</span>
+  </div>
+  <div class="q-table" id="table-anxiety"></div>
+
+  <!-- SECTION F: PERFORMANCE (Q48–55) -->
+  <div class="section-head performance">
+    <h3>Performance</h3>
+    <span class="section-range">Questions 48–55</span>
+  </div>
+  <div class="perf-table" id="table-performance"></div>
+
+  <!-- COMMENTS -->
+  <div class="comments-box">
+    <label for="comments">Comments</label>
+    <textarea id="comments" placeholder="Additional observations or notes…"></textarea>
+  </div>
+
+  <!-- SCORING PANEL -->
+  <div class="scoring-panel">
+    <h3>Scoring Summary</h3>
+    <p>For office use · Scores update automatically as you complete the form</p>
+    <div class="score-grid" id="score-grid"></div>
+  </div>
+
+  <!-- SUBMIT -->
+  <div class="submit-row">
+    <button class="btn btn-secondary" id="print-btn">Print Form</button>
+    <button class="btn btn-primary" id="submit-btn">Submit Assessment</button>
+  </div>
+
+</div>
+
+<div class="footnote">
+  The information contained in this publication should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.<br>
+  Copyright © 2002 American Academy of Pediatrics and National Initiative for Children's Healthcare Quality. Adapted from the Vanderbilt Rating Scales developed by Mark L. Wolraich, MD.
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
